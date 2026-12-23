@@ -1,0 +1,85 @@
+# The screenshots of docs/screenshots and the hub card: tests/run_host.sh tests/scripts/shots.txt (HOCKET)
+# buttons: 0 OCT- 1 OCT+ 2 FX 3 SEL 4 ENV 5 LFO 6 EDIT 7 GLO 8 HOME 9 SAVE 10 ARP 11 SEQ 12 PLAY 13 REC
+# encoders: 0 SELECT 1 ALGORITHM (ORDER) 2..5 KNOB1..4 6 PRESETS
+900 shot
+2000 keys 0x80
+2250 keys 0
+2300 keys 0x400
+2550 keys 0
+2600 keys 0x4000
+2850 keys 0
+2900 keys 0x1000
+3150 keys 0
+3200 keys 0x80000
+3450 keys 0
+3500 keys 0x20000
+3750 keys 0
+3800 keys 0x4000
+4050 keys 0
+4100 keys 0x1000
+4350 keys 0
+4400 btn 3
+4500 keys 0x4480
+6200 shot
+6300 btn 3
+8000 btn 6
+8400 shot
+8500 enc 0 1
+8700 shot
+8800 enc 0 1
+8810 enc 2 6
+9100 shot
+9200 enc 0 1
+9210 enc 4 10
+9500 shot
+9600 btn 4
+9610 enc 0 -2
+9900 shot
+10000 btn 2
+10010 enc 3 25
+10300 shot
+10400 btn 5
+10410 btn 5
+10420 enc 4 20
+10700 shot
+10800 btn 10
+10810 btn 10
+10820 enc 2 2
+10830 enc 4 1
+10900 keys 0x4480
+14600 shot
+14700 keys 0
+14800 btn 10
+14900 btn 13
+15000 keys 0x80
+15100 keys 0
+15200 keys 0x400
+15300 keys 0
+15400 btn 3
+15500 keys 0x4480
+15600 keys 0
+15700 keys 0x20000
+15800 keys 0
+15900 keys 0x4000
+16000 keys 0
+16100 btn 3
+16200 keys 0x1000
+16300 keys 0
+16400 btn 13
+16600 btn 12
+20650 shot
+20700 btn 12
+20800 btn 7
+21100 shot
+21200 btn 7
+23100 shot
+23200 btn 8
+23210 enc 2 1
+23220 enc 4 -1
+23230 enc 1 4
+23300 keys 0x1
+23400 keys 0x81
+23500 keys 0x4081
+23600 keys 0x204081
+25100 shot
+25600 end

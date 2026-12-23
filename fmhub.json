@@ -1,0 +1,12 @@
+{
+  "what": "Four very different engines that take turns. Every note you play goes to the next one: STRING (Karplus-Strong), BRASS, VOICE (it sings vowels), CHIP. In a chord every note is another instrument, and with three notes and four engines the same chord comes round differently each time. TURNS: how many notes in a row each one gets, or none. ORDER: forward, backward, back and forth, random, or the keyboard split between them. HOLD keeps the notes going; hold SEL and the turn stays. RESONATOR tuned to the key, ECHO, HALL, ARP, a 32-step SEQ of notes and chords, 8 factory and 8 user sounds, 55 scales.",
+  "kinds": [
+    "synth",
+    "experimental"
+  ],
+  "play": "https://joakimeriksson.github.io/fm1-emu/",
+  "cheat": "https://github.com/jaak-stjaaques/Hocket/blob/main/docs/OPERATOR-MANUAL.md",
+  "image": "docs/fmhub-card.png",
+  "color": "#FABE58",
+  "sounds": "presets"
+}
